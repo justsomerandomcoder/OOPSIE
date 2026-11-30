@@ -83,42 +83,38 @@ npm install
 npm run dev
 ```
 
-Then open **http://localhost:5173/oopsie/**. The `/oopsie/` path matters because it matches the GitHub Pages base path.
+Then open **http://localhost:5173/**.
 
 ## Building
 
 ```bash
 npm run build     # outputs to dist/
-npm run preview   # serves the production build at http://localhost:4173/oopsie/
+npm run preview   # serves the production build at http://localhost:4173/
 ```
 
 ---
 
 ## Deploying to GitHub Pages
 
-1. **Create a repository** named `oopsie` on GitHub.
+1. **Create a repository** on GitHub. Any name works (this one lives at [justsomerandomcoder/OOPSIE](https://github.com/justsomerandomcoder/OOPSIE)).
 2. **Push this project** to the `main` branch:
    ```bash
    git init
    git add .
    git commit -m "Initial Oopsie"
    git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/oopsie.git
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
    git push -u origin main
    ```
 3. In the repository, go to **Settings → Pages** and under **Build and deployment → Source**, choose **GitHub Actions**.
 4. The workflow in `.github/workflows/deploy.yml` runs on every push to `main`. It installs dependencies with `npm ci`, builds the site, uploads `dist/`, and deploys with the official `actions/deploy-pages` action into the `github-pages` environment.
-5. The site goes live at **https://YOUR_USERNAME.github.io/oopsie/**.
+5. The site goes live at **https://YOUR_USERNAME.github.io/YOUR_REPO/**. For this repo: **https://justsomerandomcoder.github.io/OOPSIE/**.
 
-### Using a different repository name
-The base path is set in `vite.config.js`:
-```js
-base: '/oopsie/',
-```
-Change it to `/<your-repo-name>/`, and update the favicon path in `index.html` to match. For a user site (`username.github.io`), use `base: '/'`.
+### Repository name doesn't matter
+`vite.config.js` uses a relative base (`base: './'`), so every asset loads relative to `index.html`. The same build works at `/OOPSIE/`, `/oopsie/`, a user site, or any other path, with no config changes. GitHub Pages paths are case-sensitive, so this is safer than hardcoding the repo name.
 
 ### Why HashRouter?
-GitHub Pages serves static files only. Refreshing a URL like `/oopsie/explore` would return a 404. With `HashRouter`, URLs look like `/oopsie/#/explore`, so the server only ever serves `index.html` and refreshes always work.
+GitHub Pages serves static files only. Refreshing a URL like `/OOPSIE/explore` would return a 404. With `HashRouter`, URLs look like `/OOPSIE/#/explore`, so the server only ever serves `index.html` and refreshes always work.
 
 ---
 
