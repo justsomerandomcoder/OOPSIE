@@ -1,0 +1,66 @@
+// Registry of every mini-tool. Pages and navigation read from here.
+
+export const TOOLS = [
+  {
+    id: 'card-maker',
+    name: 'Cute Card Maker',
+    short: 'Cards',
+    emoji: '💌',
+    tagline: 'Make a little card for someone nice.',
+    description: 'Birthday, thank-you, friendship and more. Customize everything and download it as a PNG.',
+    color: 'pink',
+    keywords: ['card', 'birthday', 'greeting', 'thank you', 'friend', 'png', 'congratulations'],
+  },
+  {
+    id: 'name-generator',
+    name: 'Name Generator',
+    short: 'Names',
+    emoji: '🏷️',
+    tagline: 'Usernames, nicknames, and titles galore.',
+    description: 'Generate usernames, gamer tags, cute nicknames, character names and grand titles.',
+    color: 'lavender',
+    keywords: ['name', 'username', 'nickname', 'gaming', 'character', 'title'],
+  },
+  {
+    id: 'mood-generator',
+    name: 'Mood Generator',
+    short: 'Mood',
+    emoji: '🌈',
+    tagline: 'Tell us how you feel. We’ll overreact.',
+    description: 'Pick your mood and get a color, a description, an activity and an honest interpretation.',
+    color: 'blue',
+    keywords: ['mood', 'feeling', 'emotion', 'color', 'activity'],
+  },
+  {
+    id: 'quiz-maker',
+    name: 'Quiz Maker',
+    short: 'Quizzes',
+    emoji: '🧩',
+    tagline: 'Build quizzes. Or find out which spoon you are.',
+    description: 'Create multiple-choice quizzes, play them, and try our deeply unscientific personality quizzes.',
+    color: 'cream',
+    keywords: ['quiz', 'questions', 'personality', 'trivia', 'test'],
+  },
+  {
+    id: 'decision-maker',
+    name: 'Decision Maker',
+    short: 'Decide',
+    emoji: '🎡',
+    tagline: 'Can’t decide? Let the wheel take the blame.',
+    description: 'Add your options, spin the wheel, and let fate (and a little math) choose for you.',
+    color: 'pink',
+    keywords: ['decision', 'wheel', 'spin', 'random', 'choose', 'picker'],
+  },
+  {
+    id: 'sticker-maker',
+    name: 'Sticker Maker',
+    short: 'Stickers',
+    emoji: '✨',
+    tagline: 'Tiny digital stickers with big energy.',
+    description: 'Combine emojis, text, shapes and sparkles into a sticker and export it as a transparent PNG.',
+    color: 'lavender',
+    keywords: ['sticker', 'emoji', 'badge', 'png', 'design'],
+  },
+];
+
+export const getTool = (id) => TOOLS.find((t) => t.id === id);

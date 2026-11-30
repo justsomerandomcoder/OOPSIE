@@ -1,0 +1,114 @@
+/* ===== Oopsie design tokens ===== */
+:root {
+  /* palette */
+  --pink: #ffd6e7;
+  --pink-mid: #ffb3cf;
+  --pink-strong: #f2669b;
+  --lavender: #e6dcff;
+  --lavender-mid: #cdb4f6;
+  --lavender-strong: #8b6bd6;
+  --blue: #dcecff;
+  --blue-mid: #b4d6fb;
+  --blue-strong: #4f8fd6;
+  --cream: #fff8ef;
+  --cream-mid: #ffeccf;
+  --cream-strong: #d99a3a;
+  --white: #ffffff;
+  --ink: #2d2640;
+  --ink-soft: #625a78;
+  --ink-faint: #9a93ad;
+
+  /* semantic */
+  --bg: #fffaf5;
+  --bg-tint: #fdf2f7;
+  --surface: #ffffff;
+  --surface-2: #fbf7ff;
+  --border: #efe6f3;
+  --border-strong: #e0d3ea;
+  --text: var(--ink);
+  --text-soft: var(--ink-soft);
+  --text-faint: var(--ink-faint);
+  --accent: var(--pink-strong);
+  --accent-2: var(--lavender-strong);
+  --focus: #8b6bd6;
+  --success: #3aa77a;
+
+  /* pip */
+  --pip-ink: #2d2640;
+  --pip-body-top: #ffe0ec;
+  --pip-body-bottom: #ffb3cf;
+  --pip-shadow: rgba(45, 38, 64, 0.12);
+
+  /* type */
+  --font-display: 'Fredoka', 'Nunito', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fs-xs: 0.78rem;
+  --fs-sm: 0.9rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.15rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 2rem;
+  --fs-3xl: clamp(2.3rem, 5vw, 3.6rem);
+
+  /* spacing (4px scale) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-16: 64px;
+
+  /* shape */
+  --r-sm: 10px;
+  --r-md: 16px;
+  --r-lg: 24px;
+  --r-xl: 32px;
+  --r-pill: 999px;
+
+  /* shadow */
+  --shadow-sm: 0 1px 2px rgba(45, 38, 64, 0.06), 0 2px 6px rgba(45, 38, 64, 0.04);
+  --shadow-md: 0 4px 14px rgba(117, 84, 160, 0.1), 0 1px 3px rgba(45, 38, 64, 0.06);
+  --shadow-lg: 0 16px 40px rgba(117, 84, 160, 0.16), 0 3px 8px rgba(45, 38, 64, 0.06);
+
+  --ease: cubic-bezier(0.34, 1.4, 0.64, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms;
+  --t-med: 240ms;
+
+  --maxw: 1160px;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg: #1d1a28;
+  --bg-tint: #231f31;
+  --surface: #2a2539;
+  --surface-2: #312b43;
+  --border: #3b3450;
+  --border-strong: #4a4263;
+  --text: #f5f0ff;
+  --text-soft: #c9c0dc;
+  --text-faint: #8f86a6;
+  --pink: #4a2f42;
+  --pink-mid: #6b3f5c;
+  --pink-strong: #ff8fb8;
+  --lavender: #3a3156;
+  --lavender-mid: #574a80;
+  --lavender-strong: #b89cff;
+  --blue: #2a3550;
+  --blue-mid: #3c4f74;
+  --blue-strong: #8ebdff;
+  --cream: #3a3228;
+  --cream-mid: #54462f;
+  --cream-strong: #f2c27a;
+  --focus: #b89cff;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.4);
+  --pip-shadow: rgba(0, 0, 0, 0.3);
+  color-scheme: dark;
+}
